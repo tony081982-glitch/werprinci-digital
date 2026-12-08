@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Sitemap: https://werprinci-digital.tony081982.workers.dev/sitemap.xml
+
+
+
